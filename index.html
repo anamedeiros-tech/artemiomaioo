@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lions Car Club - Ecossistema de Performance G30</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600;700&family=Montserrat:wght@800&display=swap');
+        
+        :root {
+            --gold-primary: #C5A059;
+            --gold-light: #F2D091;
+            --dark-bg: #0c0c0e;
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #0c0c0e;
+            background-image: linear-gradient(rgba(12, 12, 14, 0.94), rgba(12, 12, 14, 0.94)), url('https://raw.githubusercontent.com/anamedeiros-tech/logolions/gideão/Captura%20de%20tela%202026-04-30%20133104.png');
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            color: #e4e4e7;
+        }
+
+        .font-brand { font-family: 'Orbitron', sans-serif; }
+        .font-data { font-family: 'Montserrat', sans-serif; }
+        
+        .gold-gradient {
+            background: linear-gradient(135deg, #C5A059 0%, #F2D091 100%);
+        }
+
+        .card-meeting {
+            @apply bg-zinc-900/80 backdrop-blur-md border border-zinc-800 rounded-2xl p-6 transition-all hover:border-[#C5A059]/50;
+        }
+
+        .pillar-active {
+            @apply px-3 py-2 rounded-xl text-[10px] font-brand font-bold border border-[#C5A059] text-[#F2D091] bg-[#C5A059]/10 shadow-[0_0_15px_rgba(197,160,89,0.1)];
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0c0c0e; }
+        ::-webkit-scrollbar-thumb { background: #C5A059; border-radius: 10px; }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <!-- Cabeçalho -->
+    <header class="bg-zinc-950 text-white py-8 shadow-2xl border-b-4 border-[#C5A059] relative overflow-hidden">
+        <div class="absolute right-0 top-0 opacity-10 translate-x-1/4 -translate-y-1/4">
+             <img src="https://raw.githubusercontent.com/anamedeiros-tech/logolions/gideão/Captura%20de%20tela%202026-04-30%20133104.png" alt="Lion Logo Background" class="w-96">
+        </div>
+        
+        <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center relative z-10">
+            <div class="flex items-center space-x-6">
+                <img src="https://raw.githubusercontent.com/anamedeiros-tech/logolions/gideão/Captura%20de%20tela%202026-04-30%20133104.png" alt="Lions Car Club Logo" class="h-20 w-20 object-contain border-2 border-[#C5A059] rounded-lg p-1 bg-zinc-900">
+                <div>
+                    <h1 class="text-3xl font-brand font-bold tracking-widest text-[#F2D091]">LIONS CAR CLUB</h1>
+                    <p class="text-zinc-100 text-[10px] font-brand tracking-[0.2em] mt-1 uppercase flex items-center">
+                        <i data-lucide="map-pin" class="w-3 h-3 mr-2 text-[#C5A059]"></i>
+                        <span class="border-b border-[#C5A059]/50 pb-0.5 text-white uppercase tracking-wider">ARTECAR AUTOS</span>
+                    </p>
+                    <p class="text-zinc-400 text-sm uppercase tracking-widest font-semibold mt-3">Cultura de Performance • Consultoria G30</p>
+                </div>
+            </div>
+            <div class="mt-6 md:mt-0 text-right bg-zinc-900/50 p-4 rounded-lg border border-zinc-800">
+                <p class="text-xs text-zinc-500 uppercase font-bold tracking-tighter">Ciclo Estratégico</p>
+                <p class="text-xl font-brand text-white uppercase tracking-widest">MAIO 2026</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 mt-10 space-y-8">
+
+        <!-- Linha 1: Análise & Diagnóstico Técnico -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- 01. Gestão do Negócio -->
+            <div class="card-meeting lg:col-span-2">
+                <div class="flex items-center mb-6 space-x-2">
+                    <i data-lucide="bar-chart-3" class="w-5 h-5 text-[#C5A059]"></i>
+                    <h2 class="font-brand text-sm font-bold uppercase tracking-wider">01. Gestão: Performance Comercial (Abril)</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="text-center p-4 bg-black/40 rounded-xl border border-zinc-800">
+                        <p class="text-[10px] text-zinc-500 uppercase font-bold mb-2 tracking-widest">Volume de Leads</p>
+                        <span class="text-2xl font-data font-extrabold text-white">427</span>
+                    </div>
+                    <div class="text-center p-4 bg-black/40 rounded-xl border border-zinc-800">
+                        <p class="text-[10px] text-zinc-500 uppercase font-bold mb-2 tracking-widest">Meta de Vendas</p>
+                        <span class="text-2xl font-data font-extrabold text-[#F2D091]">15</span>
+                    </div>
+                    <div class="text-center p-4 bg-black/40 rounded-xl border border-zinc-800">
+                        <p class="text-[10px] text-zinc-500 uppercase font-bold mb-2 tracking-widest">Status Equipe</p>
+                        <span class="text-xl font-data font-extrabold text-red-600 uppercase tracking-tighter">ESTAGNADO</span>
+                        <p class="text-[8px] text-zinc-600 mt-1 uppercase font-bold tracking-tighter">Gap de Conversão</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Diagnóstico de Disrupções -->
+            <div class="card-meeting border-[#C5A059]/30 bg-[#C5A059]/5">
+                <div class="flex items-center mb-4 space-x-2">
+                    <i data-lucide="microscope" class="w-5 h-5 text-[#F2D091]"></i>
+                    <h2 class="font-brand text-xs font-bold uppercase tracking-wider text-[#F2D091]">Diagnóstico de Disrupções</h2>
+                </div>
+                <div class="space-y-4">
+                    <div class="p-3 bg-black/40 rounded-lg border border-zinc-800">
+                        <p class="text-[9px] text-[#C5A059] font-bold uppercase mb-1">Perfil de Crédito (Mura)</p>
+                        <p class="text-[11px] text-zinc-300 leading-tight italic">Alta incidência de leads com restrições financeiras. Necessidade técnica de refinar os filtros de entrada para alinhar o público ao ticket médio do estoque ativo.</p>
+                    </div>
+                    <div class="p-3 bg-black/40 rounded-lg border border-zinc-800">
+                        <p class="text-[9px] text-[#C5A059] font-bold uppercase mb-1">Funil Cego (Muda)</p>
+                        <p class="text-[11px] text-zinc-300 leading-tight italic">
+                            Preenchimento incompleto do CRM pela SDR. Essencial registrar: <span class="text-white font-bold">Leads Totais (e Canal de Origem), Agendamentos, Visitas e Fechamentos</span> para gestão baseada em dados.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Linha 2: Estratégia de Qualificação Detalhada -->
+        <div class="card-meeting border-[#C5A059]/40 bg-zinc-950/80">
+            <div class="flex items-center mb-6 space-x-2">
+                <i data-lucide="filter-x" class="w-5 h-5 text-[#C5A059]"></i>
+                <h2 class="font-brand text-sm font-bold uppercase tracking-wider text-[#C5A059]">02. Estratégias de Atração Qualificada</h2>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Filtragem via Criativo -->
+                <div class="space-y-4">
+                    <h3 class="text-xs font-brand font-bold text-white uppercase flex items-center">
+                        <span class="w-2 h-2 bg-red-500 rounded-full mr-2"></span> Filtragem Técnica no Anúncio
+                    </h3>
+                    <div class="p-4 bg-zinc-900 border-l-4 border-[#C5A059] rounded-r-xl">
+                        <p class="text-[11px] text-zinc-500 uppercase font-bold mb-1 italic">Script Recomendado:</p>
+                        <p class="text-[12px] text-zinc-200 font-bold mb-2 leading-relaxed">"PARA VOCÊ QUE PROCURA UM CARRO COM PARCELAS A PARTIR DE R$ X.XXX,XX E/OU ENTRADA A PARTIR DE R$ X.XXX,XX"</p>
+                        <p class="text-[10px] text-zinc-400">Quanto mais específico (Ex: Cronos 2023 - Ent. 10k + Parc. 999), mais qualificado será o lead. <span class="text-[#F2D091]">Menos quantidade, mais conhecimento de montante.</span></p>
+                    </div>
+                </div>
+                <!-- Plano de Indicação -->
+                <div class="space-y-4">
+                    <h3 class="text-xs font-brand font-bold text-white uppercase flex items-center">
+                        <span class="w-2 h-2 bg-emerald-500 rounded-full mr-2"></span> Plano de Indicação G30
+                    </h3>
+                    <div class="p-4 bg-emerald-500/5 border border-emerald-500/20 rounded-xl space-y-3">
+                        <p class="text-[11px] text-zinc-300 leading-relaxed">
+                            <i data-lucide="star" class="w-4 h-4 inline-block mr-1 text-emerald-500 -mt-1"></i>
+                            <strong>O Diferencial:</strong> No plano de indicação, o cliente já chega com a confiança estabelecida e **significativamente mais qualificado** do que o lead frio.
+                        </p>
+                        <ul class="space-y-2">
+                            <li class="flex items-start text-[11px] text-zinc-300">
+                                <i data-lucide="check-square" class="w-3 h-3 mr-2 text-[#C5A059] mt-0.5"></i>
+                                Definir bonificação (Sugestão: R$ 300, tanque cheio ou kit churrasco).
+                            </li>
+                            <li class="flex items-start text-[11px] text-zinc-300">
+                                <i data-lucide="video" class="w-3 h-3 mr-2 text-[#C5A059] mt-0.5"></i>
+                                Vídeo explicativo fixado no perfil para educar a base.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Linha 3: Missões Práticas & Alavanca -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div class="card-meeting">
+                <div class="flex items-center mb-6 space-x-2">
+                    <i data-lucide="target" class="w-5 h-5 text-[#C5A059]"></i>
+                    <h2 class="font-brand text-sm font-bold uppercase tracking-wider">03. Missões de Ataque (Imediato)</h2>
+                </div>
+                <div class="space-y-3">
+                    <div class="flex items-center p-3 bg-zinc-800/20 rounded-xl border-l-2 border-[#C5A059]">
+                        <span class="w-8 font-brand text-[#C5A059] text-xs font-bold">M1</span>
+                        <p class="text-xs font-semibold uppercase tracking-tight text-zinc-300">Auditoria 100%: CRM preenchido com Métrica e Canal de Origem</p>
+                    </div>
+                    <div class="flex items-center p-3 bg-zinc-800/20 rounded-xl border-l-2 border-[#C5A059]">
+                        <span class="w-8 font-brand text-[#C5A059] text-xs font-bold">M2</span>
+                        <p class="text-xs font-semibold uppercase tracking-tight text-zinc-300">Treinamento SDR: Foco em qualidade de agendamento</p>
+                    </div>
+                    <div class="flex items-center p-3 bg-zinc-800/20 rounded-xl border-l-2 border-[#C5A059]">
+                        <span class="w-8 font-brand text-[#C5A059] text-xs font-bold">M3</span>
+                        <p class="text-xs font-semibold uppercase tracking-tight text-zinc-300">Plano de Indicação: Fixar vídeo explicativo no Instagram</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-meeting border-emerald-900/30">
+                <div class="flex items-center mb-4 space-x-2 text-emerald-500">
+                    <i data-lucide="rocket" class="w-5 h-5"></i>
+                    <h2 class="font-brand text-sm font-bold uppercase tracking-wider">04. Alavanca de Qualificação</h2>
+                </div>
+                <div class="p-4 bg-emerald-950/20 rounded-xl border border-emerald-500/20">
+                    <h4 class="font-bold text-sm mb-1 text-emerald-400">Educação e Filtragem Financeira</h4>
+                    <p class="text-[11px] text-zinc-400 italic leading-relaxed">
+                        "A especificidade no anúncio e a força da indicação atuam como os maiores filtros comerciais. A clareza gera autoridade e qualifica o lead antes mesmo do clique."
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Linha 4: Metas & Cronograma -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div class="card-meeting border-[#C5A059]/40 bg-zinc-950">
+                <div class="flex items-center mb-6 space-x-2">
+                    <i data-lucide="flag" class="w-5 h-5 text-[#C5A059]"></i>
+                    <h2 class="font-brand text-sm font-bold uppercase tracking-wider text-[#C5A059]">05. Metas de Performance (Maio 2026)</h2>
+                </div>
+                <div class="grid grid-cols-2 gap-4 text-center">
+                    <div class="border-r border-zinc-800">
+                        <p class="text-[10px] text-zinc-500 uppercase font-bold mb-1 tracking-widest">Meta Ideal</p>
+                        <span class="text-5xl font-data font-extrabold text-white">15</span>
+                        <p class="text-[8px] text-zinc-600 mt-1 uppercase font-bold">Unidades</p>
+                    </div>
+                    <div>
+                        <p class="text-[10px] text-zinc-500 uppercase font-bold mb-1 tracking-widest">Estoque Ativo</p>
+                        <span class="text-5xl font-data font-extrabold text-[#F2D091]">12</span>
+                        <p class="text-[8px] text-zinc-600 mt-1 uppercase font-bold">Motos/Carros</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-meeting border-[#C5A059]/20 bg-zinc-950/60">
+                <div class="flex items-center mb-4 space-x-2">
+                    <i data-lucide="calendar-range" class="w-5 h-5 text-[#F2D091]"></i>
+                    <h2 class="font-brand text-sm font-bold uppercase tracking-wider text-[#F2D091]">06. Cronograma G30</h2>
+                </div>
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center text-[11px] py-2 border-b border-zinc-800/50">
+                        <span class="text-zinc-300 font-bold uppercase italic tracking-tight">Treinamento SDR (Ana Clara)</span>
+                        <span class="text-[#C5A059] font-brand uppercase">08/05 às 11:00</span>
+                    </div>
+                    <div class="flex justify-between items-center text-[11px] py-2 border-b border-zinc-800/50">
+                        <span class="text-zinc-300 font-bold uppercase italic tracking-tight">Campanha Dia das Mães</span>
+                        <span class="text-[#C5A059] font-brand uppercase italic">Planejado</span>
+                    </div>
+                    <div class="flex justify-between items-center text-[11px] py-2">
+                        <span class="text-zinc-300 font-bold uppercase italic tracking-tight">Revisão de Métricas de Funil (CRM)</span>
+                        <span class="text-emerald-500 font-brand uppercase">Semanal</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="mt-16 text-center opacity-30">
+        <p class="text-[8px] font-brand tracking-[0.6em] uppercase">Artecar Autos • Ecossistema de Performance G30 • 2026</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
